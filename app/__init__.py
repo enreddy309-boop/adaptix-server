@@ -1,0 +1,3 @@
+"""
+Adaptix FastApi Application Package
+"""
